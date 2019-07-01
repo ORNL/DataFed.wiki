@@ -2,11 +2,12 @@
 ## Alpha Release
 * Base functionality
   * Data CRUD, get, put operations
-  * Collections
-  * Sharing
-  * Low-level search
-  * Saved queries
-  * Projects
+  * Collections and inherited permissions
+  * Low-level search, saved queries
+  * Projects and groups
+* Web Portal
+* Command Line Interface (Python)
+* Python Client Library
 ## Beta Release
 The beta release will focus on bug fixes, reliability, and new "quality of life" features.
 * User-defined metadata schemas for input validation
