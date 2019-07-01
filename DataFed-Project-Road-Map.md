@@ -1,4 +1,0 @@
-Alpha Release
-
-Beta Release
-
