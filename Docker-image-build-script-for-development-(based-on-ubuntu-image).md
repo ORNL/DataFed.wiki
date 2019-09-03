@@ -1,3 +1,4 @@
+```
 apt-get update
 
 apt-get -y install libboost-all-dev
@@ -5,7 +6,6 @@ apt-get -y install cmake
 apt-get -y install curl
 apt-get -y install libcurl4-openssl-dev
 apt-get -y install libssl-dev
-#lcrypto
 apt-get -y install git
 apt-get -y install rapidjson-dev
 apt-get -y install libprotobuf-dev
@@ -26,4 +26,8 @@ cd DataFed
 mkdir build_dir
 cd build_dir
 cmake ..
-make
+make 
+
+# Now work on fixing the python installer
+cd python/datafed_pkg/
+```
