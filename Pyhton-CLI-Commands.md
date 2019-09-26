@@ -33,6 +33,7 @@ If a command is not supported at all, either an error message will be displayed 
 |Project List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Project View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Project Select|:heavy_check_mark:|Text|Error|:heavy_check_mark:|
+|Project Who|:heavy_check_mark:|Text|Error|:heavy_check_mark:|
 |User Help|:heavy_check_mark:|Text|Text|-|
 |User All|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |User Collab|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
