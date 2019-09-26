@@ -1,11 +1,15 @@
-Text = Interactive shell with text-formatted output
+The following table lists all CLI commands and sub-commands and indicates the how they are supported for the various modes that the CLI can be run in. The meanings of the table columns are:
 
-JSON = Interactive shell with JSON-formatted output
+* Text = Interactive use with text-formatted output
+* JSON = Interactive use with JSON-formatted output
+* Script = Non-interactive use with default JSON formatted output
+* API = Python client module using high-level command() function
 
-Script = Non-interactive shell with JSON formatted output
+"Interactive use" means running the CLI with the "-i" option which starts a DataFed client shell. In this mode, the CLI retains certain state information to improve the user experience. "Script" mode is simple the CLI run without the "-i" option, where only a single command can be executed at a time and no state information is available. By default, interactive mode uses human-readable text output; whereas script/non-interactive mode uses JSON output. Most commands support options to select a specific output format.
 
-API = Python client module using command() function
+The "Text" and "JSON" columns indicate whether a given command always complies with the default or specified output mode. Some commands only support text output regardless of output mode (for example, all help functions). Generally JSON is support for commands that retrieve records from the DataFed server as opposed to client-local state information.
 
+If a command is not supported at all, either an error message will be displayed (in the appropriate output format), or, for API mode, and exception will be raised. The API mode suppresses all console output, and the "-" status indicates commands that, when run in API mode, will produce no output.
 
 |Command|Text|JSON|Script|API|
 |-------|----|----|------|---|
