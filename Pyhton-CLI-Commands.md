@@ -66,6 +66,7 @@ If a command is not supported at all, either an error message will be displayed 
 |Verbosity Help|:heavy_check_mark:|Text|Text|-|
 |Verbosity Set|:heavy_check_mark:|Text|Error|Exception|
 |More|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
+|Setup|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Exit Help|:heavy_check_mark:|Text|Text|-|
 |Exit|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
 |Help|:heavy_check_mark:|Text|Text|-|
