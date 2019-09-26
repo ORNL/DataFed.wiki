@@ -1,56 +1,65 @@
+Text = Interactive shell with text-formatted output
+
+JSON = Interactive shell with JSON-formatted output
+
+Script = Non-interactive shell with JSON formatted output
+
+API = Python client module using command() function
+
+
 |Command|Text|JSON|Script|API|
 |-------|----|----|------|---|
-|Coll Help|Y|N|N|N|
-|Coll Create|Y|Y|Y|Y|
-|Coll View|Y|Y|Y|Y|
-|Coll Update|Y|Y|Y|Y|
-|Coll Add|Y|Y|Y|Y|
-|Coll Remove|Y|Y|Y|Y|
-|Coll Delete|Y|Y|Y|Y|
-|Data Help|Y|N|N|N|
-|Data Create|Y|Y|Y|Y|
-|Data View|Y|Y|Y|Y|
-|Data Update|Y|Y|Y|Y|
-|Data Get|Y|Y|Y|Y|
-|Data Put|Y|Y|Y|Y|
-|Data Delete|Y|Y|Y|Y|
-|Data Batch Create|Y|Y|Y|Y|
-|Data Batch Update|Y|Y|Y|Y|
-|Project Help|Y|N|N|N|
-|Project List|Y|Y|Y|Y|
-|Project View|Y|Y|Y|Y|
-|Project Select|Y|N|N|N|
-|User Help|Y|N|N|N|
-|User All|Y|Y|Y|Y|
-|User Collab|Y|Y|Y|Y|
-|User View|Y|Y|Y|Y|
-|User who|Y|Y|Y|Y|
-|Xfr Help|Y|N|N|N|
-|Xfr List|Y|Y|Y|Y|
-|Xfr Stat|Y|Y|Y|Y|
-|Shared Help|Y|N|N|N|
-|Shared User|Y|Y|Y|Y|
-|Shared Project|Y|Y|Y|Y|
-|Shared Ls|Y|Y|Y|Y|
-|Ep Help|Y|N|N|N|
-|Ep List|Y|Y|Y|Y|
-|Ep Set|Y|Y|Y|Y|
-|Ep Get|Y|Y|Y|Y|
-|Ep Default Set|Y|Y|Y|Y|
-|Ep Default Get|Y|Y|Y|Y|
-|Query Help|Y|N|N|N|
-|Query List|Y|Y|Y|Y|
-|Query Exec|Y|Y|Y|Y|
-|Ls Help|Y|N|N|N|
-|Ls|Y|Y|Y|Y|
-|Wc Help|Y|N|N|N|
-|Wc Set|Y|N|N|N|
-|Wp Help|Y|N|N|N|
-|Wp Get|Y|N|N|N|
-|Output Help|Y|N|N|N|
+|Coll Help|:heavy_check_mark:|Text|Text|-|
+|Coll Create|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Coll View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Coll Update|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Coll Add|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Coll Remove|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Coll Delete|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Help|:heavy_check_mark:|Text|Text|-|
+|Data Create|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Update|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Get|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Put|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Delete|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Batch Create|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Data Batch Update|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Project Help|:heavy_check_mark:|Text|Text|-|
+|Project List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Project View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Project Select|Y|N|N|Y|
+|User Help|:heavy_check_mark:|Text|Text|-|
+|User All|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|User Collab|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|User View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|User Who|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Xfr Help|:heavy_check_mark:|Text|Text|-|
+|Xfr List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Xfr Stat|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Shared Help|:heavy_check_mark:|Text|Text|-|
+|Shared User|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Shared Project|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Shared Ls|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Ep Help|:heavy_check_mark:|Text|Text|-|
+|Ep List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Ep Set|Y|Y|N|Y|
+|Ep Get|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Ep Default Set|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Ep Default Get|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Query Help|:heavy_check_mark:|Text|Text|-|
+|Query List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Query Exec|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Ls Help|:heavy_check_mark:|Text|Text|-|
+|Ls|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Wc Help|:heavy_check_mark:|Text|Text|-|
+|Wc Set|Y|N|N|Y|
+|Wp Help|:heavy_check_mark:|Text|Text|-|
+|Wp Get|Y|N|N|Y|
+|Output Help|:heavy_check_mark:|Text|Text|-|
 |Output Set|Y|N|N|N|
-|Verbosity Help|Y|N|N|N|
-|Verbosity Set|Y|N|N|N|
-|Exit Help|Y|N|N|N|
-|Exit|Y|N|N|N|
-|Help|Y|N|N|N|
+|Verbosity Help|:heavy_check_mark:|Text|Text|-|
+|Verbosity Set|Y|Y|Error|Error|
+|Exit Help|:heavy_check_mark:|Text|Text|-|
+|Exit|:heavy_check_mark:|:heavy_check_mark:|Error|-|
+|Help|:heavy_check_mark:|Text|Text|-|
