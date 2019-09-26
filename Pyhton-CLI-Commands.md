@@ -62,7 +62,7 @@ If a command is not supported at all, either an error message will be displayed 
 |Wp Help|:heavy_check_mark:|Text|Text|-|
 |Wp Get|:heavy_check_mark:|:heavy_check_mark:|Error|:heavy_check_mark:|
 |Output Help|:heavy_check_mark:|Text|Text|-|
-|Output Set|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
+|Output Set|:heavy_check_mark:|Text|Error|Exception|
 |Verbosity Help|:heavy_check_mark:|Text|Text|-|
 |Verbosity Set|:heavy_check_mark:|Text|Error|Exception|
 |More|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
