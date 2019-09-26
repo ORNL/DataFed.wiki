@@ -28,7 +28,7 @@ API = Python client module using command() function
 |Project Help|:heavy_check_mark:|Text|Text|-|
 |Project List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Project View|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|Project Select|Y|N|N|Y|
+|Project Select|:heavy_check_mark:|Text|Error|:heavy_check_mark:|
 |User Help|:heavy_check_mark:|Text|Text|-|
 |User All|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |User Collab|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -43,7 +43,7 @@ API = Python client module using command() function
 |Shared Ls|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Ep Help|:heavy_check_mark:|Text|Text|-|
 |Ep List|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|Ep Set|Y|Y|N|Y|
+|Ep Set|:heavy_check_mark:|:heavy_check_mark:|Error|:heavy_check_mark:|
 |Ep Get|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Ep Default Set|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Ep Default Get|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
@@ -53,13 +53,14 @@ API = Python client module using command() function
 |Ls Help|:heavy_check_mark:|Text|Text|-|
 |Ls|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Wc Help|:heavy_check_mark:|Text|Text|-|
-|Wc Set|Y|N|N|Y|
+|Wc Set|:heavy_check_mark:|:heavy_check_mark:|Error|:heavy_check_mark:|
+|Wc Get|:heavy_check_mark:|:heavy_check_mark:|Error|:heavy_check_mark:|
 |Wp Help|:heavy_check_mark:|Text|Text|-|
-|Wp Get|Y|N|N|Y|
+|Wp Get|:heavy_check_mark:|:heavy_check_mark:|Error|:heavy_check_mark:|
 |Output Help|:heavy_check_mark:|Text|Text|-|
-|Output Set|Y|N|N|N|
+|Output Set|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
 |Verbosity Help|:heavy_check_mark:|Text|Text|-|
-|Verbosity Set|Y|Y|Error|Error|
+|Verbosity Set|:heavy_check_mark:|Text|Error|Exception|
 |Exit Help|:heavy_check_mark:|Text|Text|-|
-|Exit|:heavy_check_mark:|:heavy_check_mark:|Error|-|
+|Exit|:heavy_check_mark:|:heavy_check_mark:|Error|Exception|
 |Help|:heavy_check_mark:|Text|Text|-|
