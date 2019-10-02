@@ -31,6 +31,8 @@ The beta release will focus on bug fixes, availability, reliability, recovery, a
   * Move core services off CADES to OLCF OpenShift (maybe? must investigate suitability)
   * Deploy core database on cluster with data shards
 * Quality of Life:
+  * Moving raw data between repositories
+  * Transfer of data ownership
   * FUSE "direct" local data access via NFS
   * Get and co-located metadata files with raw data
   * Use local metadata files for update/synchronization with core
