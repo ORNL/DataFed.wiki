@@ -6,5 +6,5 @@ DataFed utilizes Globus for efficient and secure data transfers, as well as for 
 
 # DataFed Publications and Presentations
 
-[DataFed CSCI 2019 Paper](files/DataFed_CSCI_2019.pdf "DataFed CSCI 2019 PDF")
+[DataFed: Towards Reproducible Research via Federated Data Management (CSCI 2019)](files/DataFed_CSCI_2019.pdf "DataFed CSCI 2019 PDF")
 
