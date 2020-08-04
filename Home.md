@@ -1,39 +1,12 @@
-# Project Road Map
-## Alpha Release
-* Base functionality
-  * Data CRUD, get, put operations
-  * Collections and inherited permissions
-  * Low-level search, saved queries
-  * Projects and groups
-* Web Portal
-* Command Line Interface (Python)
-* Python Client Library
-* No focus on availability, reliability, or disaster recovery
-## Beta Release
-The beta release will focus on bug fixes, availability, reliability, recovery, and some "quality of life" features.
-* Metadata Schema support:
-  * User-defined metadata schemas for input validation
-  * Evolution of metadata schemas (mapping old fields to new)
-  * Automatic translation of old metadata to new schemas
-  * Schema-generated metadata input forms for web portal (create and update records)
-  * Schema-guided metadata search wizard for web portal
-* Reliability
-  * Proper handling of long-running background tasks (state stored in DB)
-  * Better awareness and handling of conflicting concurrent tasks
-  * Detection and reporting of update collisions (using record revision #)
-* Recovery
-  * Back-up/restore of core database:
-    * Duplication and co-location of metadata on data repositories
-    * Re-synchronize of database with stored metadata
-  * Mitigation of accidental data loss
-    * Mark data (record and raw data) as deleted, but delay storage recovery (i.e. use a "trash can" paradigm)
-* Availability
-  * Move core services off CADES to OLCF OpenShift (maybe? must investigate suitability)
-  * Deploy core database on cluster with data shards
-* Quality of Life:
-  * Moving raw data between repositories
-  * Transfer of data ownership
-  * FUSE "direct" local data access via NFS
-  * Get and co-located metadata files with raw data
-  * Use local metadata files for update/synchronization with core
-  * Mirroring / auto-synchronization of whole collections on local storage
+# DataFed Introduction
+
+DataFed is a federated data collaboration and management system for science. DataFed provides many features that ease the data management burden associated with general scientific research; however, the primary goal of DataFed is to improve scientific data quality by enabling precise full-life-cycle control over data artifacts, with the ability to uniformly share and access data across geographically distributed facilities. The combined capabilities of DataFed directly support the concept of "repeatable science" by unambiguously identifying data, capturing context and metadata, and by providing the means to access and utilize data globally.
+
+DataFed can be thought of as a "Tier 2+" distributed data storage system - meaning it is intended for creating and working with data that is of medium- to long-term significance to the owner and/or collaborators. Unlike a Tier 1 storage system (i.e. a local file system), DataFed compromises raw access performance in favor of FAIR principles. While DataFed shares many features with Tier 3 storage systems (i.e. data archives), DataFed allows data and metadata to be updated and specifically includes features for disseminating any changes to downstream dependents (via provenance) and/or data subscribers. DataFed also provides additional collaboration features to enable precise "in-band" communication regarding data and collections of data (as opposed to ad hoc methods such as email).
+
+DataFed utilizes Globus for efficient and secure data transfers, as well as for user authentication. Globus can be thought of as a "data network" where data transfers take place between Globus "endpoints" - which are Globus services that enable access to underlying file systems hosted by member organizations. DataFed adds a data management layer on top of Globus that permits data to be located and accessed without needing to know where the data is physically stored within the Globus network. Because DataFed relies heavily on Globus, it is recommended that DataFed users familiarize themselves with how Globus works from ther online documentation at [https://www.globus.org/what-we-do](https://www.globus.org/what-we-do "Globus Documentation Link").
+
+# DataFed Publications and Presentations
+
+[DataFed CSCI 2019 Paper](files/DataFed_CSCI_2019.pdf "DataFed CSCI 2019 PDF")
+
