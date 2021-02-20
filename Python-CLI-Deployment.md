@@ -14,4 +14,5 @@ To deploy to TestPyPi, run:
 
 To deploy to PyPi, run:
 
-    TBD
+    python3 -m twine upload --skip-existing dist/*
+
